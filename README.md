@@ -10,6 +10,12 @@ Video minh họa các thao tác trên phiên bản Web: nhập địa hình và 
 
 **[▶ Xem video demo trên YouTube](https://youtu.be/dWjcKlP6m3U)**
 
+## 🎬 Video trong repository
+
+Bản video không lời (10 phút 33 giây, 1600×900), được lưu trực tiếp trong repository này. Video chia 10 chương theo từng phần demo.
+
+**[▶ Tải hoặc xem videodemo_DATN.mp4](./videodemo_DATN.mp4)**
+
 ## Liên kết
 
 - Bản demo trực tuyến: https://flood-simulation-seven.vercel.app/
